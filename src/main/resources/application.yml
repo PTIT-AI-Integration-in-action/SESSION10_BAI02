@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ss10-bt02
+
+# Cấu hình Langfuse an toàn: key đặt ở đây, không hardcode trong mã nguồn.
+# Dùng biến môi trường trên production, giá trị mặc định chỉ dành cho local dev.
+langfuse:
+  public-key: ${LANGFUSE_PUBLIC_KEY:pk-lf-9d40511a-4dbe-4493-a276-779e95af587a}
+  secret-key: ${LANGFUSE_SECRET_KEY:sk-lf-dbbb7004-c524-4a15-a269-4e2c6901e5e1}
+  host: ${LANGFUSE_HOST:http://localhost:3000}
+  enabled: true
+
+server:
+  port: 8082
